@@ -14,9 +14,6 @@ Fill the Devpost form top to bottom using this page. Text in the boxes is ready 
 | 8 | Image gallery | Upload `docs/screenshots/devpost/1-result.png` … `5-fix-rates.png` in order, with captions from box 8 |
 | 9 | Submission questions | Track: **Theme Track — Rethinking Waste**; Theme paragraph: box 9; repo and video links as above |
 
-If the Arbiter Hacks rules ask you to disclose AI tools, add `claude-code` in Built with and one line in “How we
-built it”.
-
 ---
 
 ## 2. Elevator pitch
