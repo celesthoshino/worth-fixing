@@ -25,6 +25,8 @@ Broken? Don’t bin it yet. See your odds of getting it fixed, learned from 601,
 ## 4. About the project
 
 ```markdown
+**Track:** Theme Track — Rethinking Waste
+
 ## Inspiration
 Most broken things don’t have to become waste. At community repair events, volunteers fix about two thirds of what people bring in, on the spot. But at home, the moment something breaks is exactly when nobody knows whether fixing it is realistic, so the default wins: bin it, buy new. Meanwhile, repair groups have published the outcomes of more than 600,000 repair attempts as open data. We wanted to put that evidence in people’s hands at the moment they decide.
 
@@ -66,6 +68,9 @@ Repair works far more often than most people assume: two thirds of items are fix
 - **Opt-in outcome sharing**, so real-world results flow back into Open Repair Data.
 - **Photo identification** with an on-device model (still no server), plus repair-vs-replace cost estimates and more languages.
 - **Policy evidence:** publish data on why repairs fail, per product category, to support right-to-repair rules such as the EU’s Directive 2024/1799.
+
+## Theme Track: the waste problem and how we'd measure success
+We target the disposal of broken household items that could have been repaired: small electricals like kettles, vacuums, laptops, lamps and headphones, plus clothes, bikes and furniture. They get binned at the moment they break because people can’t tell whether a repair is realistic. E-waste alone reached 62 billion kg in 2022, with only 22.3% documented as recycled (Global E-waste Monitor 2024). Yet across 601,544 community repair attempts, 66% of items were fixed on the spot and 81% were fixed or fixable, and repair prevents waste outright instead of processing it. Worth Fixing? intervenes at that decision point with evidence-based odds and a route to repair. To measure whether it works, we would pilot it with a repair café network or a council’s waste pages and A/B test showing the odds versus not showing them. We would track (1) the share of users who choose a repair route instead of replacing; (2) the share of those repairs that succeed, from the app’s “did it work?” follow-ups, converted into kg of waste prevented and CO₂e avoided with The Restart Project’s per-category factors; and (3) prediction quality, by re-running our held-out evaluation (currently 2.3 points of calibration error on 241,109 unseen repairs) on every new Open Repair Data release. Success means more repair attempts per 100 broken items, with odds that stay well calibrated.
 ```
 
 ## 5. Built with
