@@ -1,0 +1,61 @@
+import {
+  AirVent, Armchair, BatteryCharging, Bike, Blend, Box, Camera, Clock, Coffee, CookingPot, Disc3, Drill, Fan,
+  Gamepad2, Gem, Hammer, Headphones, House, Keyboard, Lamp, Laptop, Lightbulb, Microwave, Monitor, Mouse, Music,
+  Plug, Printer, Projector, Radio, Sandwich, Scissors, Shirt, Shredder, Smartphone, Sparkles, Speaker, Tablet,
+  ToyBrick, Tv, Video, Wind, Zap, type LucideIcon,
+} from 'lucide-react';
+import type { IconKey } from '../lib/categories.ts';
+
+const ICONS: Record<IconKey, LucideIcon> = {
+  vacuum: Wind,
+  lamp: Lamp,
+  drill: Drill,
+  coffee: Coffee,
+  plug: Plug,
+  speaker: Speaker,
+  blender: Blend,
+  cooking: CookingPot,
+  radio: Radio,
+  laptop: Laptop,
+  sewing: Scissors,
+  clock: Clock,
+  microwave: Microwave,
+  toaster: Sandwich,
+  lights: Lightbulb,
+  iron: Zap,
+  kettle: Coffee,
+  toy: ToyBrick,
+  beauty: Sparkles,
+  printer: Printer,
+  remote: Tv,
+  charger: BatteryCharging,
+  stereo: Disc3,
+  phone: Smartphone,
+  tv: Monitor,
+  tablet: Tablet,
+  headphones: Headphones,
+  dryer: Wind,
+  fan: Fan,
+  gamepad: Gamepad2,
+  mouse: Mouse,
+  shredder: Shredder,
+  air: AirVent,
+  desktop: Keyboard,
+  camera: Camera,
+  projector: Projector,
+  console: Gamepad2,
+  music: Music,
+  video: Video,
+  misc: Hammer,
+  shirt: Shirt,
+  home: House,
+  bike: Bike,
+  gem: Gem,
+  sofa: Armchair,
+  box: Box,
+};
+
+export function ItemIcon({ icon, size = 22 }: { icon: IconKey; size?: number }) {
+  const Icon = ICONS[icon];
+  return <Icon size={size} aria-hidden="true" focusable="false" strokeWidth={1.75} />;
+}

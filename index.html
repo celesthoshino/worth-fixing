@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Worth Fixing? — repair odds from 600,000 real repairs</title>
+    <meta
+      name="description"
+      content="Broken? Don't bin it yet. See the odds of fixing it, learned from 601,544 real repair attempts at community repair events in 34 countries."
+    />
+    <meta name="theme-color" content="#1b64be" />
+    <meta property="og:title" content="Worth Fixing?" />
+    <meta
+      property="og:description"
+      content="See the odds of fixing a broken item before you bin it — learned from 601,544 real repair attempts."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // Apply a saved theme before first paint so there is no flash of the wrong theme.
+      try {
+        var saved = localStorage.getItem('worth-fixing:theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Worth Fixing? needs JavaScript to calculate repair odds.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

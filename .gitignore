@@ -1,0 +1,16 @@
+# dependencies & build output
+node_modules/
+dist/
+coverage/
+
+# raw Open Repair Data downloads (~115 MB) — re-create with `npm run data:fetch`
+data/raw/
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.env
+.env.*

@@ -1,0 +1,661 @@
+{
+  "generatedAt": "2026-12-01T09:40:21.944Z",
+  "smoothing": 50,
+  "validation": {
+    "trainBefore": "2024-01-01",
+    "validateFrom": "2024-01-01",
+    "validateTo": "2024-12-31",
+    "grid": [
+      {
+        "m": 2,
+        "logLoss": 0.7789404109562886
+      },
+      {
+        "m": 5,
+        "logLoss": 0.7776611699597727
+      },
+      {
+        "m": 10,
+        "logLoss": 0.7768684799578381
+      },
+      {
+        "m": 20,
+        "logLoss": 0.776278368920636
+      },
+      {
+        "m": 50,
+        "logLoss": 0.7759441830610487
+      },
+      {
+        "m": 100,
+        "logLoss": 0.7761789219796928
+      },
+      {
+        "m": 200,
+        "logLoss": 0.7770179590448543
+      },
+      {
+        "m": 500,
+        "logLoss": 0.779455554660789
+      }
+    ]
+  },
+  "test": {
+    "trainBefore": "2025-01-01",
+    "testFrom": "2025-01-01",
+    "testTo": "2026-07-31",
+    "trainRows": 360435,
+    "testRows": 241109,
+    "variants": [
+      {
+        "id": "global",
+        "label": "Overall repair rate (baseline)",
+        "n": 241109,
+        "logLoss": 0.8364915784496227,
+        "brier": 0.47860890523402005,
+        "fixed": {
+          "brier": 0.215948719239967,
+          "auc": 0.5
+        },
+        "fixable": {
+          "brier": 0.14562074900877753,
+          "auc": 0.5
+        },
+        "ece": 0.040687252544645114
+      },
+      {
+        "id": "category",
+        "label": "Product category only",
+        "n": 241109,
+        "logLoss": 0.7578617455517945,
+        "brier": 0.4332553124461816,
+        "fixed": {
+          "brier": 0.1879241070229666,
+          "auc": 0.7140545561436806
+        },
+        "fixable": {
+          "brier": 0.13177577099918497,
+          "auc": 0.7250976289844968
+        },
+        "ece": 0.017191189142720015
+      },
+      {
+        "id": "category+age",
+        "label": "Category + age",
+        "n": 241109,
+        "logLoss": 0.7558769105886642,
+        "brier": 0.43257615810714206,
+        "fixed": {
+          "brier": 0.18777157389466506,
+          "auc": 0.7163155204941253
+        },
+        "fixable": {
+          "brier": 0.13155081125807153,
+          "auc": 0.7272559847018613
+        },
+        "ece": 0.021166218968548645
+      },
+      {
+        "id": "category+symptom",
+        "label": "Category + symptom",
+        "n": 241109,
+        "logLoss": 0.7432514233027018,
+        "brier": 0.4233789822934479,
+        "fixed": {
+          "brier": 0.18243307239431183,
+          "auc": 0.7382896586838366
+        },
+        "fixable": {
+          "brier": 0.12852440266518328,
+          "auc": 0.749099195506058
+        },
+        "ece": 0.020309415125174278
+      },
+      {
+        "id": "full",
+        "label": "Worth Fixing? (category + symptom + age)",
+        "n": 241109,
+        "logLoss": 0.7419898238046856,
+        "brier": 0.423057245101392,
+        "fixed": {
+          "brier": 0.18233232650680453,
+          "auc": 0.7395650067360213
+        },
+        "fixable": {
+          "brier": 0.12841249653579742,
+          "auc": 0.7502615184411965
+        },
+        "ece": 0.02288341634939167
+      }
+    ],
+    "calibration": [
+      {
+        "from": 0,
+        "to": 0.1,
+        "n": 0,
+        "meanPredicted": null,
+        "observed": null
+      },
+      {
+        "from": 0.1,
+        "to": 0.2,
+        "n": 207,
+        "meanPredicted": 0.1746031062408072,
+        "observed": 0.15942028985507245
+      },
+      {
+        "from": 0.2,
+        "to": 0.3,
+        "n": 2498,
+        "meanPredicted": 0.2684782837115812,
+        "observed": 0.2397918334667734
+      },
+      {
+        "from": 0.3,
+        "to": 0.4,
+        "n": 8978,
+        "meanPredicted": 0.35800923232661924,
+        "observed": 0.3529739362887057
+      },
+      {
+        "from": 0.4,
+        "to": 0.5,
+        "n": 38947,
+        "meanPredicted": 0.46225054637037705,
+        "observed": 0.47777749248979384
+      },
+      {
+        "from": 0.5,
+        "to": 0.6,
+        "n": 56262,
+        "meanPredicted": 0.5501996315476412,
+        "observed": 0.5825423909565959
+      },
+      {
+        "from": 0.6,
+        "to": 0.7,
+        "n": 23015,
+        "meanPredicted": 0.6386314853362077,
+        "observed": 0.6547469041929177
+      },
+      {
+        "from": 0.7,
+        "to": 0.8,
+        "n": 28104,
+        "meanPredicted": 0.7383675055648636,
+        "observed": 0.77166951323655
+      },
+      {
+        "from": 0.8,
+        "to": 0.9,
+        "n": 44119,
+        "meanPredicted": 0.8336328324395278,
+        "observed": 0.8613749178358531
+      },
+      {
+        "from": 0.9,
+        "to": 1,
+        "n": 38979,
+        "meanPredicted": 0.9166416841252611,
+        "observed": 0.9279868647220298
+      }
+    ],
+    "electricalVariants": [
+      {
+        "id": "global",
+        "label": "Overall repair rate (baseline)",
+        "n": 152509,
+        "logLoss": 0.9799468972437198,
+        "brier": 0.5837737158344336,
+        "fixed": {
+          "brier": 0.24954136837960478,
+          "auc": 0.5
+        },
+        "fixable": {
+          "brier": 0.19175223814355286,
+          "auc": 0.5
+        },
+        "ece": 0.07259094305247016
+      },
+      {
+        "id": "category",
+        "label": "Product category only",
+        "n": 152509,
+        "logLoss": 0.9490419302511509,
+        "brier": 0.5632330670977362,
+        "fixed": {
+          "brier": 0.23822839849788147,
+          "auc": 0.5881072479240564
+        },
+        "fixable": {
+          "brier": 0.18391859652193726,
+          "auc": 0.6024578863543558
+        },
+        "ece": 0.01682086134643338
+      },
+      {
+        "id": "category+age",
+        "label": "Category + age",
+        "n": 152509,
+        "logLoss": 0.94744676097435,
+        "brier": 0.5625625921137121,
+        "fixed": {
+          "brier": 0.23814870650526387,
+          "auc": 0.5907658302092548
+        },
+        "fixable": {
+          "brier": 0.18362952896946588,
+          "auc": 0.6057477237355444
+        },
+        "ece": 0.021289016968917097
+      },
+      {
+        "id": "category+symptom",
+        "label": "Category + symptom",
+        "n": 152509,
+        "logLoss": 0.9259437512115106,
+        "brier": 0.5476190896485662,
+        "fixed": {
+          "brier": 0.2295473510299922,
+          "auc": 0.6407050461703743
+        },
+        "fixable": {
+          "brier": 0.17877834796189937,
+          "auc": 0.6480071795501509
+        },
+        "ece": 0.021750618596175293
+      },
+      {
+        "id": "full",
+        "label": "Worth Fixing? (category + symptom + age)",
+        "n": 152509,
+        "logLoss": 0.9254919805522221,
+        "brier": 0.5475136730603881,
+        "fixed": {
+          "brier": 0.22954953204054596,
+          "auc": 0.641008659756657
+        },
+        "fixable": {
+          "brier": 0.17866801244012803,
+          "auc": 0.6493066698234148
+        },
+        "ece": 0.024003819002181105
+      }
+    ],
+    "coverage": {
+      "electricalRows": 152509,
+      "withSymptom": 70055,
+      "withAge": 77633
+    },
+    "categoryChecks": [
+      {
+        "ords": "Vacuum",
+        "n": 13793,
+        "predictedFixed": 0.5718143447740842,
+        "observedFixed": 0.5897194228956717,
+        "predictedFixable": 0.7747834344019865,
+        "observedFixable": 0.7794533459000943
+      },
+      {
+        "ords": "Lamp",
+        "n": 11181,
+        "predictedFixed": 0.7191604905471056,
+        "observedFixed": 0.7324926214113228,
+        "predictedFixable": 0.8939367107444958,
+        "observedFixable": 0.8848940166353636
+      },
+      {
+        "ords": "Power tool",
+        "n": 11083,
+        "predictedFixed": 0.5443904813398462,
+        "observedFixed": 0.5707840837318415,
+        "predictedFixable": 0.7316792088427385,
+        "observedFixable": 0.7405034737886854
+      },
+      {
+        "ords": "Coffee maker",
+        "n": 9081,
+        "predictedFixed": 0.48390957282279456,
+        "observedFixed": 0.49829313952207904,
+        "predictedFixable": 0.6989616384327149,
+        "observedFixable": 0.6987115956392468
+      },
+      {
+        "ords": "Small home electrical",
+        "n": 9014,
+        "predictedFixed": 0.5705475038360869,
+        "observedFixed": 0.579542933214999,
+        "predictedFixable": 0.7388786357502214,
+        "observedFixable": 0.7252052362990903
+      },
+      {
+        "ords": "Hi-Fi separates",
+        "n": 8029,
+        "predictedFixed": 0.48993069932008365,
+        "observedFixed": 0.4924648150454602,
+        "predictedFixable": 0.7252568186963528,
+        "observedFixable": 0.7049445759123179
+      },
+      {
+        "ords": "Food processor",
+        "n": 8052,
+        "predictedFixed": 0.5335494784423204,
+        "observedFixed": 0.5678092399403875,
+        "predictedFixable": 0.698579567819754,
+        "observedFixable": 0.7072776949826131
+      },
+      {
+        "ords": "Small kitchen item",
+        "n": 7622,
+        "predictedFixed": 0.5118061164804545,
+        "observedFixed": 0.5289950144319077,
+        "predictedFixable": 0.7006839118702952,
+        "observedFixable": 0.6966675413277355
+      },
+      {
+        "ords": "Portable radio",
+        "n": 6608,
+        "predictedFixed": 0.5539895826672506,
+        "observedFixed": 0.5800544794188862,
+        "predictedFixable": 0.7528034318073663,
+        "observedFixable": 0.7330508474576272
+      },
+      {
+        "ords": "Laptop",
+        "n": 4816,
+        "predictedFixed": 0.542740779014101,
+        "observedFixed": 0.6013289036544851,
+        "predictedFixable": 0.846379114174399,
+        "observedFixable": 0.8507059800664452
+      },
+      {
+        "ords": "Sewing machine",
+        "n": 6633,
+        "predictedFixed": 0.7039692527503261,
+        "observedFixed": 0.7434041911653851,
+        "predictedFixable": 0.8628789727820587,
+        "observedFixable": 0.8827076737524499
+      },
+      {
+        "ords": "Watch/clock",
+        "n": 5584,
+        "predictedFixed": 0.6166939862097601,
+        "observedFixed": 0.6441618911174785,
+        "predictedFixable": 0.7983137041833808,
+        "observedFixable": 0.809634670487106
+      },
+      {
+        "ords": "Large home electrical",
+        "n": 5258,
+        "predictedFixed": 0.5083429107617949,
+        "observedFixed": 0.5631418790414606,
+        "predictedFixable": 0.7470138370020563,
+        "observedFixable": 0.7491441612780525
+      },
+      {
+        "ords": "Toaster",
+        "n": 3766,
+        "predictedFixed": 0.48697481037733875,
+        "observedFixed": 0.5265533722782794,
+        "predictedFixable": 0.630192105948111,
+        "observedFixable": 0.6468401486988847
+      },
+      {
+        "ords": "Decorative or safety lights",
+        "n": 3870,
+        "predictedFixed": 0.6477917101993577,
+        "observedFixed": 0.6472868217054264,
+        "predictedFixable": 0.8010894206522668,
+        "observedFixable": 0.7945736434108527
+      },
+      {
+        "ords": "Iron",
+        "n": 3262,
+        "predictedFixed": 0.4745026666402115,
+        "observedFixed": 0.49662783568362967,
+        "predictedFixable": 0.6875604191682807,
+        "observedFixable": 0.7020232985898222
+      },
+      {
+        "ords": "Kettle",
+        "n": 3195,
+        "predictedFixed": 0.41898732213741835,
+        "observedFixed": 0.4519561815336463,
+        "predictedFixable": 0.552194438243709,
+        "observedFixable": 0.568075117370892
+      },
+      {
+        "ords": "Toy",
+        "n": 3238,
+        "predictedFixed": 0.6259558097146253,
+        "observedFixed": 0.6056207535515751,
+        "predictedFixable": 0.8110839712278586,
+        "observedFixable": 0.7634342186534898
+      },
+      {
+        "ords": "Hair & beauty item",
+        "n": 2750,
+        "predictedFixed": 0.5174718814628344,
+        "observedFixed": 0.524,
+        "predictedFixable": 0.6977371265933748,
+        "observedFixable": 0.6807272727272727
+      },
+      {
+        "ords": "Printer/scanner",
+        "n": 2285,
+        "predictedFixed": 0.40710920636150555,
+        "observedFixed": 0.4551422319474836,
+        "predictedFixable": 0.6427318458575745,
+        "observedFixable": 0.6573304157549235
+      },
+      {
+        "ords": "TV and gaming-related accessories",
+        "n": 2502,
+        "predictedFixed": 0.4781252680448333,
+        "observedFixed": 0.5123900879296562,
+        "predictedFixable": 0.6915553747795092,
+        "observedFixable": 0.6858513189448441
+      },
+      {
+        "ords": "Battery/charger/adapter",
+        "n": 2803,
+        "predictedFixed": 0.5955275506963927,
+        "observedFixed": 0.5972172672136996,
+        "predictedFixable": 0.7499842279269553,
+        "observedFixable": 0.7178023546200499
+      },
+      {
+        "ords": "Hi-Fi integrated",
+        "n": 2329,
+        "predictedFixed": 0.476237621735512,
+        "observedFixed": 0.4950622584800343,
+        "predictedFixable": 0.7215757812260353,
+        "observedFixable": 0.7148990983254616
+      },
+      {
+        "ords": "Mobile",
+        "n": 1383,
+        "predictedFixed": 0.5266047044618849,
+        "observedFixed": 0.6399132321041214,
+        "predictedFixable": 0.8474377268964909,
+        "observedFixable": 0.8438177874186551
+      },
+      {
+        "ords": "Flat screen",
+        "n": 1429,
+        "predictedFixed": 0.30981168713167967,
+        "observedFixed": 0.31210636808957315,
+        "predictedFixable": 0.5992338633109636,
+        "observedFixable": 0.5990202939118264
+      },
+      {
+        "ords": "Tablet",
+        "n": 1302,
+        "predictedFixed": 0.42081406540903016,
+        "observedFixed": 0.4754224270353303,
+        "predictedFixable": 0.7621662128630222,
+        "observedFixable": 0.7135176651305684
+      },
+      {
+        "ords": "Headphones",
+        "n": 1504,
+        "predictedFixed": 0.5587134869139049,
+        "observedFixed": 0.5724734042553191,
+        "predictedFixable": 0.7657234617143942,
+        "observedFixable": 0.7440159574468085
+      },
+      {
+        "ords": "Hair dryer",
+        "n": 1731,
+        "predictedFixed": 0.6819682545382513,
+        "observedFixed": 0.6741767764298093,
+        "predictedFixable": 0.7616870503666563,
+        "observedFixable": 0.756210283073368
+      },
+      {
+        "ords": "Fan",
+        "n": 1653,
+        "predictedFixed": 0.5562462539952052,
+        "observedFixed": 0.5674531155474895,
+        "predictedFixable": 0.6823421510728115,
+        "observedFixable": 0.6817906836055656
+      },
+      {
+        "ords": "Handheld entertainment device",
+        "n": 1028,
+        "predictedFixed": 0.4886430630663671,
+        "observedFixed": 0.49513618677042803,
+        "predictedFixable": 0.7776010096699277,
+        "observedFixable": 0.7383268482490273
+      },
+      {
+        "ords": "PC accessory",
+        "n": 875,
+        "predictedFixed": 0.5156320430894801,
+        "observedFixed": 0.5988571428571429,
+        "predictedFixable": 0.7606468411472646,
+        "observedFixable": 0.752
+      },
+      {
+        "ords": "Paper shredder",
+        "n": 857,
+        "predictedFixed": 0.6029354880772461,
+        "observedFixed": 0.6557759626604434,
+        "predictedFixable": 0.6989047552856155,
+        "observedFixable": 0.7397899649941657
+      },
+      {
+        "ords": "Aircon/dehumidifier",
+        "n": 756,
+        "predictedFixed": 0.44546257002627726,
+        "observedFixed": 0.44312169312169314,
+        "predictedFixable": 0.6960611344373262,
+        "observedFixable": 0.6468253968253969
+      },
+      {
+        "ords": "Desktop computer",
+        "n": 630,
+        "predictedFixed": 0.5910667296812124,
+        "observedFixed": 0.6238095238095238,
+        "predictedFixable": 0.8521969655151939,
+        "observedFixable": 0.846031746031746
+      },
+      {
+        "ords": "Digital compact camera",
+        "n": 548,
+        "predictedFixed": 0.38808160375897316,
+        "observedFixed": 0.41605839416058393,
+        "predictedFixable": 0.6566686839641582,
+        "observedFixable": 0.6259124087591241
+      },
+      {
+        "ords": "Projector",
+        "n": 623,
+        "predictedFixed": 0.5432877144832012,
+        "observedFixed": 0.5682182985553772,
+        "predictedFixable": 0.7835709892139274,
+        "observedFixable": 0.7656500802568218
+      },
+      {
+        "ords": "Games console",
+        "n": 507,
+        "predictedFixed": 0.4537499577027278,
+        "observedFixed": 0.4457593688362919,
+        "predictedFixable": 0.7618952951240683,
+        "observedFixable": 0.7514792899408284
+      },
+      {
+        "ords": "Musical instrument",
+        "n": 476,
+        "predictedFixed": 0.6305078110413909,
+        "observedFixed": 0.5903361344537815,
+        "predictedFixable": 0.8578472073486108,
+        "observedFixable": 0.8256302521008403
+      },
+      {
+        "ords": "DSLR/video camera",
+        "n": 346,
+        "predictedFixed": 0.35255295539320325,
+        "observedFixed": 0.33815028901734107,
+        "predictedFixable": 0.6485298646326504,
+        "observedFixable": 0.546242774566474
+      },
+      {
+        "ords": "Misc",
+        "n": 107,
+        "predictedFixed": 0.5805401643481685,
+        "observedFixed": 0.6915887850467289,
+        "predictedFixable": 0.7623375825536525,
+        "observedFixable": 0.8130841121495327
+      },
+      {
+        "ords": "Unpowered - Textile",
+        "n": 44728,
+        "predictedFixed": 0.9126822497009691,
+        "observedFixed": 0.9237390448935789,
+        "predictedFixable": 0.9691451010855023,
+        "observedFixable": 0.9734618136290467
+      },
+      {
+        "ords": "Unpowered - Household",
+        "n": 27577,
+        "predictedFixed": 0.8126413677090686,
+        "observedFixed": 0.8496210610291185,
+        "predictedFixable": 0.9145998738191738,
+        "observedFixable": 0.9330964209304855
+      },
+      {
+        "ords": "Unpowered - Bicycle",
+        "n": 6816,
+        "predictedFixed": 0.8438752861323771,
+        "observedFixed": 0.846537558685446,
+        "predictedFixable": 0.9526185577447354,
+        "observedFixable": 0.9571596244131455
+      },
+      {
+        "ords": "Unpowered - Jewellery",
+        "n": 5559,
+        "predictedFixed": 0.8126392918329606,
+        "observedFixed": 0.8440366972477065,
+        "predictedFixable": 0.9358932000447694,
+        "observedFixable": 0.94225580140313
+      },
+      {
+        "ords": "Unpowered - Furniture",
+        "n": 3635,
+        "predictedFixed": 0.7571440679960175,
+        "observedFixed": 0.7914718019257222,
+        "predictedFixable": 0.9320344583718841,
+        "observedFixable": 0.9364511691884456
+      },
+      {
+        "ords": "Unpowered - Other",
+        "n": 285,
+        "predictedFixed": 0.7270304454169645,
+        "observedFixed": 0.8140350877192982,
+        "predictedFixable": 0.8479504710123174,
+        "observedFixable": 0.8771929824561403
+      }
+    ]
+  }
+}
